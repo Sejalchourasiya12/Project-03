@@ -1,0 +1,32 @@
+<?xml version="1.0"?>
+<!DOCTYPE hibernate-mapping PUBLIC "-//Hibernate/Hibernate Mapping DTD 3.0//EN"
+"http://hibernate.sourceforge.net/hibernate-mapping-3.0.dtd">
+<hibernate-mapping>
+    <class name="in.co.rays.project_3.dto.MovieTicketDTO" table="ST_MOVIETICKETDTO">
+        <id name="id" type="java.lang.Long" access="field">
+            <column name="ID" />
+            <generator class="increment" />
+        </id>
+        <property name="ticketNumber" type="java.lang.String" access="field">
+            <column name="TICKETNUMBER" />
+        </property>
+        <property name="movieName" type="java.lang.String" access="field">
+            <column name="MOVIENAME" />
+        </property>
+        <property name="customerName" type="java.lang.String" access="field">
+            <column name="CUSTOMERNAME" />
+        </property>
+        <property name="theaterName" type="java.lang.String" access="field">
+            <column name="THEATERNAME" />
+        </property>
+        <property name="seatNumber" type="java.lang.String" access="field">
+            <column name="SEATNUMBER" />
+        </property>
+        <property name="ticketPrice" type="java.lang.String" access="field">
+            <column name="TICKETPRICE" />
+        </property>
+        <property name="bookingStatus" type="java.lang.String" access="field">
+            <column name="BOOKINGSTATUS" />
+        </property>
+    </class>
+</hibernate-mapping>
