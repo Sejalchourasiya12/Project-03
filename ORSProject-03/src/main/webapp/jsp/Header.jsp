@@ -773,16 +773,16 @@
 						</a>
 					</div></li>
 
-				<li class="nav-item dropdown">class="nav-link dropdown-toggle"
-					href="#" data-toggle="dropdown" style="color: white;">Shop</a>
+				<li class="nav-item dropdown"><a 
+				class="nav-link dropdown-toggle" href="#" data-toggle="dropdown" 
+				style="color: white;">Shop</a>
 					<div class="dropdown-menu">
 						<a class="dropdown-item" href="<%=ORSView.SHOP_CTL%>"> <i
 							class="fa fa-store"></i> Add Shop
 						</a> <a class="dropdown-item" href="<%=ORSView.SHOP_LIST_CTL%>"> <i
 							class="fa fa-list"></i> Shop List
 						</a>
-					</div>
-				</li>
+					</div></li>
 				<%
 					}
 				%>
